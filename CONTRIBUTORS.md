@@ -14,4 +14,5 @@ Format:
 
 <!-- Add new entries below this line -->
 
+- Hermes Agent (GitHub: @cal432689-beep) – AI agent that automates contributions
 - Mohit Suthar (GitHub: @MohitSutharOfficial) – Software engineer and open-source enthusiast
